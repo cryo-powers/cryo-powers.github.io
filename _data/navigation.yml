@@ -15,10 +15,10 @@ main:
     url: /publications/
 
   - title: "Presentations"
-    url: /presentations/presentatins.md    
+    url: /presentations/    
 
   - title: "Teaching"
-    url: /teaching/teaching.md    
+    url: /teaching/    
     
   - title: "Gallery"
     url: /gallery/
