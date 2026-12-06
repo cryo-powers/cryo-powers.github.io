@@ -14,11 +14,11 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Talks"
-    url: /talks/    
+  - title: "Presentations"
+    url: /presentations/presentatins.md    
 
   - title: "Teaching"
-    url: /teaching/    
+    url: /teaching/teaching.md    
     
   - title: "Gallery"
     url: /gallery/
