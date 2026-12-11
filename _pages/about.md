@@ -28,7 +28,6 @@ A major part of my current work focuses on the rates and spatial patterns of roc
 
 
 **Remote Sensing and Geospatial Analysis**
-
 I use satellite remote sensing and GIS to screen large mountain areas that are difficult to access. Examples include snow-persistence mapping with Normalized Difference Snow Indices, which feeds into ground-temperature and permafrost models. I work with ArcGIS, ENVI, Google Earth Engine, and Python, and I use UAV photogrammetry for high-resolution surveys. I am also a certified FAA Part 107 remote pilot.
 
 **Coastal Groundwater Processes**
