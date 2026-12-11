@@ -37,6 +37,6 @@ Before turning to the Andes, I studied tidal groundwater processes in the Slaugh
 
 
 **Contact**
-
+------
 Department of Earth Sciences, University of Delaware mcpowers@udel.edu
 
