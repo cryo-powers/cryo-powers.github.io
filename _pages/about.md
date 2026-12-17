@@ -27,6 +27,7 @@ This work is supported by a DENIN Research Fellowship and a GSA Foundation McGil
 A major part of my current work focuses on the rates and spatial patterns of rock-glacier motion at El Altar. I use inclinometers, ground-temperature records, and geomorphic surveys to study how these ice-rich landforms move and how their subsurface ice structure relates to that movement. A manuscript on this work is in preparation.
 
 
+
 **Remote Sensing and Geospatial Analysis**
 I use satellite remote sensing and GIS to screen large mountain areas that are difficult to access. Examples include snow-persistence mapping with Normalized Difference Snow Indices, which feeds into ground-temperature and permafrost models. I work with ArcGIS, ENVI, Google Earth Engine, and Python, and I use UAV photogrammetry for high-resolution surveys. I am also a certified FAA Part 107 remote pilot.
 
@@ -38,5 +39,6 @@ Before turning to the Andes, I studied tidal groundwater processes in the Slaugh
 **Contact**
 ------
 Department of Earth Sciences, University of Delaware
+
 <mcpowers@udel.edu>
 
